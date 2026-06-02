@@ -1,2 +1,2 @@
-# User-Gender-Prediction-Model-from-text
-This project explores a Machine Learning model designed to predict author gender from written text. Using the Kaggle Blog Authorship Corpus, we trained Logistic Regression+ TF-IDF Vectorisation. Our focus extends beyond mere accuracy to interpretability and a critical error analysis, revealing insights into how such models operate.
+# MALAYALAM N GRAM GENERATOR USING GUI
+This project involves the development of a Python application for the automated collection of Malayalam language data through web scraping, corpus-based linguistic analysis, and the generation of N-grams via an interactive graphical user interface.
