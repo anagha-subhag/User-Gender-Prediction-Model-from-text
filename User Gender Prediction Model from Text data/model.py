@@ -163,15 +163,8 @@ else:
     print("Hypothesis NOT SUPPORTED: 'Style' is equal to or stronger than 'Topic'.")
 
 
+# FEATURE IMPORTANCE (The "Why")
 
-
- 
-
-
-
-    # ==========================================
-# 5. FEATURE IMPORTANCE (The "Why")
-# ==========================================
 
 def show_top_features(model, vectorizer, model_name, n=20):
     # Get the list of words (features)
@@ -187,8 +180,8 @@ def show_top_features(model, vectorizer, model_name, n=20):
     sorted_indices = np.argsort(coefs)
     
     # Extract top words
-    top_female_words = [feature_names[i] for i in sorted_indices[:n]]       # Most Negative
-    top_male_words =   [feature_names[i] for i in sorted_indices[-n:][::-1]] # Most Positive
+    top_female_words = [feature_names[i] for i in sorted_indices[:n]]       
+    top_male_words =   [feature_names[i] for i in sorted_indices[-n:][::-1]] 
     
     print(f"\n--- Top {n} Predictors for {model_name} ---")
     print(f"FEMALE INDICATORS: {', '.join(top_female_words)}")
